@@ -1,0 +1,43 @@
+{
+  "source_sha256": "8b5c93f7642d659e64b51be9f6172c86c2825417f376ca1800ed331515e6f929",
+  "output_sha256": "2e32bc0a5f41f7beb6f985dfdfe96e7805d36d561f78516ef2e3df5fdb1fd5dc",
+  "source_bytes": 1844676,
+  "output_bytes": 1880617,
+  "under_form_limit": true,
+  "structural": {
+    "paragraphs": [
+      1006,
+      1006
+    ],
+    "tables": [
+      76,
+      76
+    ],
+    "sections": [
+      85,
+      85
+    ],
+    "inline_shapes": [
+      7,
+      7
+    ],
+    "package_parts": [
+      168,
+      168
+    ],
+    "text_blocks": [
+      4254,
+      4254
+    ],
+    "media_files": [
+      8,
+      8
+    ],
+    "media_hashes_preserved": true
+  },
+  "reviewed_source_labels_remaining": 0,
+  "detected_original_values_remaining": 0,
+  "remaining_label_locations": [],
+  "author_scrubbed": true,
+  "zip_and_xml_validation": "passed during atomic output generation"
+}

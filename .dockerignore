@@ -1,0 +1,10 @@
+.git
+.pytest_cache
+__pycache__
+*.py[cod]
+.codex_qa
+tmp
+artifacts/private
+Enterprise Data - Assignment.docx
+Red Herring Prospectus.docx
+tests/output

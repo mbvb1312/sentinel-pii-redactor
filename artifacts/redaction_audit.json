@@ -1,0 +1,46 @@
+{
+  "tool": "Sentinel PII Redaction Tool",
+  "tool_version": "1.0.0",
+  "generated_at_utc": "2026-08-12T22:25:19.617361+00:00",
+  "input_sha256": "8b5c93f7642d659e64b51be9f6172c86c2825417f376ca1800ed331515e6f929",
+  "output_sha256": "2e32bc0a5f41f7beb6f985dfdfe96e7805d36d561f78516ef2e3df5fdb1fd5dc",
+  "privacy_note": "This report intentionally excludes original and replacement values.",
+  "stats": {
+    "blocks_scanned": 4254,
+    "replacements": 592,
+    "unique_entities": 219,
+    "by_type": {
+      "ADDRESS": 28,
+      "EMAIL": 52,
+      "ORGANIZATION": 292,
+      "PERSON": 184,
+      "PHONE": 36
+    },
+    "unique_by_type": {
+      "ADDRESS": 21,
+      "EMAIL": 26,
+      "ORGANIZATION": 106,
+      "PERSON": 44,
+      "PHONE": 22
+    },
+    "by_source": {
+      "document.consistent_mention": 36,
+      "regex.address_label": 2,
+      "regex.address_postcode": 25,
+      "regex.email": 52,
+      "regex.organization_suffix": 217,
+      "regex.person_label": 42,
+      "regex.phone_context": 36,
+      "spacy.organization": 56,
+      "spacy.person": 126
+    },
+    "parts_modified": [
+      "word/document.xml",
+      "word/header68.xml"
+    ],
+    "warnings": [
+      "Text embedded in raster images, charts, or unsupported embedded objects requires manual review."
+    ],
+    "nlp_model": "en_core_web_sm"
+  }
+}

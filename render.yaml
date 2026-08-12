@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: sentinel-pii-redactor
+    runtime: docker
+    plan: free
+    autoDeploy: false
+    healthCheckPath: /_stcore/health

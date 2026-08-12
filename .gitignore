@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+.codex_qa/
+tmp/
+artifacts/private/
+tests/output/
+
+# Supplied source documents are intentionally excluded from the public repo.
+Enterprise Data - Assignment.docx
+Red Herring Prospectus.docx
+
+# Generated local files
+*.tmp
+~$*.docx

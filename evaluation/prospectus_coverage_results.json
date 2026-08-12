@@ -1,0 +1,37 @@
+{
+  "dataset": "Prospectus reviewed coverage sample v1.0",
+  "scope": "Recall-oriented coverage audit; synthetic gold set supplies precision and full nine-category evaluation.",
+  "model": "en_core_web_sm",
+  "labels": 69,
+  "detected": 69,
+  "coverage_recall": 1.0,
+  "per_type": {
+    "ADDRESS": {
+      "labels": 7,
+      "detected": 7,
+      "recall": 1.0
+    },
+    "EMAIL": {
+      "labels": 12,
+      "detected": 12,
+      "recall": 1.0
+    },
+    "ORGANIZATION": {
+      "labels": 20,
+      "detected": 20,
+      "recall": 1.0
+    },
+    "PERSON": {
+      "labels": 20,
+      "detected": 20,
+      "recall": 1.0
+    },
+    "PHONE": {
+      "labels": 10,
+      "detected": 10,
+      "recall": 1.0
+    }
+  },
+  "misses": [],
+  "privacy_note": "No original entity values are stored in labels or results."
+}

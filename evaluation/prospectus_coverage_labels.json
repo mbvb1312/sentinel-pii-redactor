@@ -1,0 +1,561 @@
+{
+  "dataset": "Prospectus reviewed coverage sample v1.0",
+  "source_filename": "Red Herring Prospectus.docx",
+  "source_sha256": "8b5c93f7642d659e64b51be9f6172c86c2825417f376ca1800ed331515e6f929",
+  "privacy_note": "Original values are intentionally omitted. Spans are usable only with the supplied source document.",
+  "scope": "Recall-oriented coverage audit; synthetic gold set supplies precision and full nine-category evaluation.",
+  "labels": [
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 23,
+      "text_sha256": "abe21026b80cc6666d9e63df31477e6921c8e73080a54521291bfa863ad6439d",
+      "type": "PERSON",
+      "start": 0,
+      "end": 17
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 25,
+      "text_sha256": "8f9ba2f879027cf3e61e05383b0d0802054f5f6087c74e00d051598d919c4900",
+      "type": "EMAIL",
+      "start": 7,
+      "end": 38
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 55,
+      "text_sha256": "36ba1dec5dbdcb8a09ba0c552b84ac78910a21246cc396ee9da536bf5ed7fdc9",
+      "type": "PERSON",
+      "start": 0,
+      "end": 21
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 59,
+      "text_sha256": "dec68d4c2647c45cab7f0dabf2f139e7696c73167874c8c44c369040fa4b18c4",
+      "type": "PERSON",
+      "start": 0,
+      "end": 19
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 63,
+      "text_sha256": "48e1b9c7fa64cf3249a0ff9ea3d5a1df22c85a4d1cd51128e02a5d2eb8c05eae",
+      "type": "PERSON",
+      "start": 0,
+      "end": 19
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 67,
+      "text_sha256": "f53afbc33a3e02c5418ae9ef647c1eb1ea3afaca443e35a41fad8d9ec96c9331",
+      "type": "PERSON",
+      "start": 0,
+      "end": 18
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 71,
+      "text_sha256": "9dfb7e27ac236a68ef2b6a8944722773ab4617b7b55024a42a20ee6da15ae535",
+      "type": "ORGANIZATION",
+      "start": 17,
+      "end": 37
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 93,
+      "text_sha256": "97db7b42d468075482a9925fa0cb73047ff99404b54542776ec024c86e838488",
+      "type": "PERSON",
+      "start": 0,
+      "end": 11
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 93,
+      "text_sha256": "97db7b42d468075482a9925fa0cb73047ff99404b54542776ec024c86e838488",
+      "type": "PERSON",
+      "start": 13,
+      "end": 27
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 94,
+      "text_sha256": "ebe2c338cdf7beeb863d7b02b05b9868ad87c0de07300466c253e5c4a9c13d30",
+      "type": "EMAIL",
+      "start": 7,
+      "end": 25
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 101,
+      "text_sha256": "2e188235949a9aaa89d6f05cecd9b9940aa191ee7381f0c8f04053f23d561cf0",
+      "type": "PERSON",
+      "start": 0,
+      "end": 14
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 101,
+      "text_sha256": "2e188235949a9aaa89d6f05cecd9b9940aa191ee7381f0c8f04053f23d561cf0",
+      "type": "PERSON",
+      "start": 16,
+      "end": 29
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 103,
+      "text_sha256": "05d326cb73fb353103bca9c79d66a2b7048ef838bc26a3f30666ba1c46f3692e",
+      "type": "EMAIL",
+      "start": 7,
+      "end": 30
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 104,
+      "text_sha256": "2fc8b78784721c6d53dcbb0aec34708c65e06af0614c5ae4a22560ae14575eb4",
+      "type": "PHONE",
+      "start": 11,
+      "end": 27
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 109,
+      "text_sha256": "82572f1b2749386bd40a24f5ef86b8fde69ea98a441bc0ee61f466851c749e0e",
+      "type": "ORGANIZATION",
+      "start": 0,
+      "end": 33
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 111,
+      "text_sha256": "387eac142dd7d0f0a664919dc57fa924c469c5ec547878975399aae291cb21ea",
+      "type": "PERSON",
+      "start": 0,
+      "end": 20
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 112,
+      "text_sha256": "76a814fae8e6c2c6370f84db3f58022fc1f8bcbfd317862581f95ef5062879d7",
+      "type": "PHONE",
+      "start": 11,
+      "end": 26
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 113,
+      "text_sha256": "8056a26d42a8b7873a50f14610757dfb38b3c62f68560234d37322c51b8ebc6f",
+      "type": "EMAIL",
+      "start": 8,
+      "end": 45
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 133,
+      "text_sha256": "ef6ab146113bc75b1675798cef163c580f1e735e5bd95d2c573144e8b5b27455",
+      "type": "ORGANIZATION",
+      "start": 44,
+      "end": 84
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 133,
+      "text_sha256": "ef6ab146113bc75b1675798cef163c580f1e735e5bd95d2c573144e8b5b27455",
+      "type": "ORGANIZATION",
+      "start": 362,
+      "end": 395
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 133,
+      "text_sha256": "ef6ab146113bc75b1675798cef163c580f1e735e5bd95d2c573144e8b5b27455",
+      "type": "ORGANIZATION",
+      "start": 1529,
+      "end": 1554
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 135,
+      "text_sha256": "a1524ff0bbcb2ce4c034240db1edfc679f65c5b66fb5e3829a4a747c4c053b65",
+      "type": "ADDRESS",
+      "start": 19,
+      "end": 115
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 136,
+      "text_sha256": "32b9f0f7ebe512b0704b2259e0740c58c4550e202bdecd63e3fcb043acb44155",
+      "type": "ADDRESS",
+      "start": 18,
+      "end": 117
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 137,
+      "text_sha256": "f59d2402b25f9a93f8fd378989572d06cba6a0dad30df8918ad90c85ffbfcb77",
+      "type": "PHONE",
+      "start": 88,
+      "end": 105
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 167,
+      "text_sha256": "ba7e425b75639503369f99314e3698c3eeb43bebb8cb279ac385be7a70518448",
+      "type": "ORGANIZATION",
+      "start": 0,
+      "end": 32
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 168,
+      "text_sha256": "df45154c0b6879202e69b18dfed6a79e525bf76d55438303b6f2c338697f2a48",
+      "type": "ADDRESS",
+      "start": 0,
+      "end": 124
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 169,
+      "text_sha256": "c114eb054d58a0c66a4d8039b8313753b45f974a7b2d334bb6b1f41a8db04fb0",
+      "type": "PHONE",
+      "start": 5,
+      "end": 20
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 172,
+      "text_sha256": "9ed92e1be943512236fda438826837b41407d0fc899ff515c4e48f8c74fbca1b",
+      "type": "EMAIL",
+      "start": 26,
+      "end": 55
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 175,
+      "text_sha256": "b0165693e253546b569b6d13e3164cc0cf41d9da4c4738cb189a255a45ef4f11",
+      "type": "ORGANIZATION",
+      "start": 0,
+      "end": 24
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 180,
+      "text_sha256": "2fa2e97cdf44efc536de3e4d206731b75adb81d4de756c5527ea547a4ff3a088",
+      "type": "EMAIL",
+      "start": 26,
+      "end": 58
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 185,
+      "text_sha256": "faa7647badea794d13fe3cb14000c3cf49f039a2bc4e6bea460f5ac8ab06619b",
+      "type": "ADDRESS",
+      "start": 2,
+      "end": 95
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 248,
+      "text_sha256": "c868c776acd2189300f9764847384bb09d77d53ce97d52a7705923685dc1f685",
+      "type": "ORGANIZATION",
+      "start": 129,
+      "end": 172
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 253,
+      "text_sha256": "761e0f89e352ba8f99a6837151b311a4e0305b3141a9f6b2d0f9ad8cd884a44d",
+      "type": "PERSON",
+      "start": 50,
+      "end": 65
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 255,
+      "text_sha256": "7c2821a74d51bacea4c1dbe3b3b5ebc1893a590afd627004b33d81fac5e8cf09",
+      "type": "PERSON",
+      "start": 50,
+      "end": 60
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 281,
+      "text_sha256": "3b1d220db89f92f5fa3f251cb0af66c67c2e3e9643173ccbfbce10c689de10e3",
+      "type": "ORGANIZATION",
+      "start": 18,
+      "end": 49
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 508,
+      "text_sha256": "35e852ed12cc12e3755e261abf3bb823ffaca9063b7d1ac7537a0bb034ed9519",
+      "type": "ORGANIZATION",
+      "start": 182,
+      "end": 199
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2396,
+      "text_sha256": "54f727d75d133b103b64de2499a6e0eb9780bfe5261b15453d6f13b932663eae",
+      "type": "ORGANIZATION",
+      "start": 61,
+      "end": 82
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2396,
+      "text_sha256": "54f727d75d133b103b64de2499a6e0eb9780bfe5261b15453d6f13b932663eae",
+      "type": "ORGANIZATION",
+      "start": 84,
+      "end": 125
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2396,
+      "text_sha256": "54f727d75d133b103b64de2499a6e0eb9780bfe5261b15453d6f13b932663eae",
+      "type": "ORGANIZATION",
+      "start": 127,
+      "end": 168
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2396,
+      "text_sha256": "54f727d75d133b103b64de2499a6e0eb9780bfe5261b15453d6f13b932663eae",
+      "type": "ORGANIZATION",
+      "start": 170,
+      "end": 201
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2396,
+      "text_sha256": "54f727d75d133b103b64de2499a6e0eb9780bfe5261b15453d6f13b932663eae",
+      "type": "ORGANIZATION",
+      "start": 203,
+      "end": 252
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2582,
+      "text_sha256": "1a69150012e37a0a9bc13f9dff43e07f70de30a312bb99fdc9d3156eca399384",
+      "type": "ORGANIZATION",
+      "start": 55,
+      "end": 73
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2582,
+      "text_sha256": "1a69150012e37a0a9bc13f9dff43e07f70de30a312bb99fdc9d3156eca399384",
+      "type": "ORGANIZATION",
+      "start": 75,
+      "end": 101
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2582,
+      "text_sha256": "1a69150012e37a0a9bc13f9dff43e07f70de30a312bb99fdc9d3156eca399384",
+      "type": "ORGANIZATION",
+      "start": 103,
+      "end": 130
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2582,
+      "text_sha256": "1a69150012e37a0a9bc13f9dff43e07f70de30a312bb99fdc9d3156eca399384",
+      "type": "ORGANIZATION",
+      "start": 152,
+      "end": 189
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 2582,
+      "text_sha256": "1a69150012e37a0a9bc13f9dff43e07f70de30a312bb99fdc9d3156eca399384",
+      "type": "ORGANIZATION",
+      "start": 191,
+      "end": 211
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 3130,
+      "text_sha256": "71c2ff6bf6c11e030b43b679ce5f581fb24200ec26a84c054a7da5cb933d22cc",
+      "type": "PERSON",
+      "start": 73,
+      "end": 94
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 3130,
+      "text_sha256": "71c2ff6bf6c11e030b43b679ce5f581fb24200ec26a84c054a7da5cb933d22cc",
+      "type": "PERSON",
+      "start": 176,
+      "end": 193
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 3130,
+      "text_sha256": "71c2ff6bf6c11e030b43b679ce5f581fb24200ec26a84c054a7da5cb933d22cc",
+      "type": "PERSON",
+      "start": 198,
+      "end": 215
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 3499,
+      "text_sha256": "4d5a9803b64682e33bc35a71e13d37115feaf5ccb6f1549b4ee34eabcd9aa2be",
+      "type": "ADDRESS",
+      "start": 50,
+      "end": 169
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 3873,
+      "text_sha256": "a3bd07143875e092a7a617bb73948cded088cd06df1d91b19fcb2d2f609663b3",
+      "type": "PERSON",
+      "start": 386,
+      "end": 404
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4249,
+      "text_sha256": "b3450ac28c85cc501b32fa796ddd41f517a69f1aee25d8d498835a81aef970d9",
+      "type": "PHONE",
+      "start": 11,
+      "end": 28
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4250,
+      "text_sha256": "698d6cb2931b54f7f3d5e864dcfdb788697405a06f6926f9c8db9f1bdbf01ff2",
+      "type": "EMAIL",
+      "start": 27,
+      "end": 53
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4250,
+      "text_sha256": "698d6cb2931b54f7f3d5e864dcfdb788697405a06f6926f9c8db9f1bdbf01ff2",
+      "type": "EMAIL",
+      "start": 59,
+      "end": 83
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4252,
+      "text_sha256": "8724ffd5fa321b537c691d27b895ee229c0fe1cd2d0d34cae7bb67fae03ba4d0",
+      "type": "PERSON",
+      "start": 16,
+      "end": 31
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4266,
+      "text_sha256": "53e6c8bb254ed6b880ba9ec5fbb529cff77a68cddd53bc9cb5413222d843f12a",
+      "type": "EMAIL",
+      "start": 7,
+      "end": 23
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4267,
+      "text_sha256": "5dba3783c6a43696c645cecf48349651697891976f288f3e90218dee9e889791",
+      "type": "PHONE",
+      "start": 11,
+      "end": 27
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4280,
+      "text_sha256": "edaebc4e155797e74c78f225d4a2434c48bc86c0776550957c25562f5f74e108",
+      "type": "PHONE",
+      "start": 11,
+      "end": 26
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4281,
+      "text_sha256": "a3de57868ea38bd7bc37cb0604f05db8bfa96bc07acf010eb0e962cb2a48ea25",
+      "type": "EMAIL",
+      "start": 7,
+      "end": 36
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4281,
+      "text_sha256": "a3de57868ea38bd7bc37cb0604f05db8bfa96bc07acf010eb0e962cb2a48ea25",
+      "type": "EMAIL",
+      "start": 38,
+      "end": 64
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4281,
+      "text_sha256": "a3de57868ea38bd7bc37cb0604f05db8bfa96bc07acf010eb0e962cb2a48ea25",
+      "type": "EMAIL",
+      "start": 65,
+      "end": 88
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4282,
+      "text_sha256": "b248792e45d0de263605cb737fe38197ec1998193f50d3c9dea106053f0a3edf",
+      "type": "PERSON",
+      "start": 16,
+      "end": 26
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4282,
+      "text_sha256": "b248792e45d0de263605cb737fe38197ec1998193f50d3c9dea106053f0a3edf",
+      "type": "PERSON",
+      "start": 28,
+      "end": 41
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4282,
+      "text_sha256": "b248792e45d0de263605cb737fe38197ec1998193f50d3c9dea106053f0a3edf",
+      "type": "PERSON",
+      "start": 43,
+      "end": 54
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4289,
+      "text_sha256": "8f28e4e20b8a96102ce112b0dc339d391670a217d97a7179392d5b75e3254872",
+      "type": "ADDRESS",
+      "start": 0,
+      "end": 79
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4363,
+      "text_sha256": "f7d3343ed2f7f830f1a32d302f800afb60ef4d4c2d6912f1e694f9448b689dd6",
+      "type": "ADDRESS",
+      "start": 25,
+      "end": 99
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4376,
+      "text_sha256": "a0cf902a908ec368fba5dc9cbd3fc892a00af9d0ebcb451894d55a03762abc58",
+      "type": "PHONE",
+      "start": 11,
+      "end": 27
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4394,
+      "text_sha256": "2b7778cb198d6343bdc605556c1300b1bf507440a0a09373ff4bd49814c42029",
+      "type": "PHONE",
+      "start": 11,
+      "end": 26
+    },
+    {
+      "part": "word/document.xml",
+      "paragraph_index": 4399,
+      "text_sha256": "9d1b3608f28183361c8cea9cae97c4f9096cea59a24271d80da95c7a2153dc4b",
+      "type": "PHONE",
+      "start": 11,
+      "end": 26
+    }
+  ]
+}
