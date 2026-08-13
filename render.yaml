@@ -3,5 +3,5 @@ services:
     name: sentinel-pii-redactor
     runtime: docker
     plan: free
-    autoDeploy: false
+    autoDeploy: true
     healthCheckPath: /_stcore/health
