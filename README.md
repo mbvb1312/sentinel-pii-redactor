@@ -4,6 +4,22 @@ Privacy-first DOCX pseudonymization for enterprise documents. Sentinel detects p
 
 > Assignment: PII Redaction Tool - Scaler AI Labs
 
+[![Tests](https://github.com/mbvb1312/sentinel-pii-redactor/actions/workflows/test.yml/badge.svg)](https://github.com/mbvb1312/sentinel-pii-redactor/actions/workflows/test.yml)
+[![Live demo](https://img.shields.io/badge/live%20demo-Render-EA3323)](https://sentinel-pii-redactor.onrender.com)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-111111)](https://www.python.org/)
+
+## Reviewer quick links
+
+| Review item | Link |
+|---|---|
+| Live application | [Open Sentinel PII](https://sentinel-pii-redactor.onrender.com) |
+| Evaluation strategy and metrics | [Open the two-page PDF](output/pdf/Evaluation_Strategy_and_Metrics_Report.pdf) |
+| Final processed document | [Download the redacted DOCX](artifacts/Red_Herring_Prospectus_PII_Redacted.docx) |
+| Reproducible metrics | [Controlled results](evaluation/results.json) · [Prospectus coverage](evaluation/prospectus_coverage_results.json) |
+| Automated verification | [GitHub Actions](https://github.com/mbvb1312/sentinel-pii-redactor/actions/workflows/test.yml) |
+
+The fastest review path is: open the live application, upload a DOCX containing synthetic PII, run redaction, inspect the occurrence summary, and download both the processed DOCX and PII-free audit JSON. No API key, account, or paid service is required.
+
 ## Why this solution stands out
 
 - **Hybrid detection:** validated regular expressions, contextual rules, a reviewed allowlist, optional spaCy NER, and document-level consistency propagation.
@@ -63,12 +79,19 @@ Bonus contextual recognizers are included for PAN and Aadhaar values, but only w
 
 ## Quick start
 
-Python 3.11 or newer is recommended.
+Python 3.11 or newer is recommended. The deployment and CI use Python 3.12.
+
+```powershell
+# Windows PowerShell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
 
 ```bash
-python -m venv .venv
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
+# Linux / macOS
+python3 -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
@@ -100,10 +123,12 @@ Uploaded files are handled inside a temporary directory that is removed at the e
 ## Evaluation reproduction
 
 ```bash
-python evaluation/run_evaluation.py
-python evaluation/run_prospectus_coverage.py "Red Herring Prospectus.docx"
+python -m evaluation.run_evaluation
+python -m evaluation.run_prospectus_coverage "Red Herring Prospectus.docx"
 python -m pytest
 ```
+
+The controlled gold-set evaluation and tests run directly from this public repository. The prospectus coverage command additionally requires the supplied original assignment DOCX, which is intentionally excluded from Git to prevent publishing unredacted data.
 
 - `gold_cases.json` contains exact-span labels for all required categories and difficult non-PII examples.
 - `prospectus_coverage_labels.json` stores only source hash, part, paragraph index, text hash, type, and character offsets. It intentionally excludes original PII values.

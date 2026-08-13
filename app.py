@@ -315,6 +315,7 @@ if process and uploaded is not None:
         data=output_bytes,
         file_name=f"{base_name}_PII_Redacted.docx",
         mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        on_click="ignore",
         use_container_width=True,
     )
     d2.download_button(
@@ -322,6 +323,7 @@ if process and uploaded is not None:
         data=audit_bytes,
         file_name=f"{base_name}_audit.json",
         mime="application/json",
+        on_click="ignore",
         use_container_width=True,
     )
     st.warning(
