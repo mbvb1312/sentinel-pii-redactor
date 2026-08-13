@@ -24,34 +24,34 @@ st.markdown(
     """
     <style>
       :root {
-        --ink: #132033;
-        --muted: #66758a;
-        --line: #dce3ec;
-        --surface: #ffffff;
-        --soft: #f5f7fb;
-        --indigo: #5146e5;
-        --indigo-dark: #3f36c8;
-        --teal: #0d9488;
-        --navy: #101b2d;
+        --ink: #111111;
+        --muted: #625f5a;
+        --line: #cfc8be;
+        --surface: #faf7f2;
+        --soft: #ebe5dd;
+        --indigo: #ea3323;
+        --indigo-dark: #cb291d;
+        --teal: #287a55;
+        --navy: #0f0f0f;
       }
 
       [data-testid="stAppViewContainer"] {
-        background:
-          radial-gradient(circle at 8% 0%, rgba(81,70,229,.06), transparent 28rem),
-          #fbfcfe;
+        background: #f4f0ea;
       }
-      [data-testid="stHeader"] {background: rgba(251,252,254,.88);}
+      [data-testid="stHeader"] {background: rgba(244,240,234,.90); backdrop-filter:blur(14px);}
       .block-container {max-width: 1180px; padding-top: 1.4rem; padding-bottom: 2.2rem;}
       h1, h2, h3, p {color: var(--ink);}
 
       .hero {
         overflow: hidden;
         position: relative;
-        background: var(--navy);
-        border: 1px solid #24324a;
-        border-radius: 24px;
+        background-color: var(--surface);
+        background-image: linear-gradient(#e8e2da 1px, transparent 1px), linear-gradient(90deg, #e8e2da 1px, transparent 1px);
+        background-size: 32px 32px;
+        border: 1px solid var(--ink);
+        border-radius: 8px;
         padding: 34px 38px 32px;
-        box-shadow: 0 18px 50px rgba(16,27,45,.14);
+        box-shadow: 10px 10px 0 var(--ink);
         margin-bottom: 18px;
       }
       .hero::after {
@@ -61,38 +61,39 @@ st.markdown(
         height: 330px;
         right: -150px;
         top: -180px;
-        border: 75px solid rgba(108,99,255,.20);
+        border: 75px solid rgba(234,51,35,.12);
         border-radius: 50%;
       }
       .brand-row {display:flex; align-items:center; gap:11px; margin-bottom:26px; position:relative; z-index:1;}
       .brand-mark {
         display:inline-flex; width:34px; height:34px; align-items:center; justify-content:center;
-        border-radius:10px; background:#655cf2; color:white; font-weight:800; font-size:17px;
+        border-radius:6px; background:var(--ink); color:var(--indigo); font-weight:800; font-size:17px;
       }
-      .brand-name {color:#fff; font-size:17px; font-weight:750; letter-spacing:.01em;}
+      .brand-name {color:var(--ink); font-family:Georgia,serif; font-size:18px; font-weight:600; letter-spacing:-.01em;}
       .status-pill {
-        margin-left:auto; color:#c9f7e9; border:1px solid rgba(110,231,183,.28);
-        background:rgba(16,185,129,.10); border-radius:999px; padding:6px 11px;
+        margin-left:auto; color:#1f6547; border:1px solid #a8cbb9;
+        background:#e1efe7; border-radius:999px; padding:6px 11px;
         font-size:12px; font-weight:650;
       }
       .status-dot {display:inline-block; width:7px; height:7px; background:#4ade80; border-radius:50%; margin-right:7px;}
       .hero h1 {
-        position:relative; z-index:1; color:#fff; margin:0; max-width:780px;
-        font-size:clamp(2.15rem,4.5vw,4rem); line-height:1.03; letter-spacing:-.045em;
+        position:relative; z-index:1; color:var(--ink); margin:0; max-width:820px;
+        font-family:Georgia,"Times New Roman",serif; font-weight:500;
+        font-size:clamp(2.15rem,4.5vw,4rem); line-height:.99; letter-spacing:-.045em;
       }
       .hero-copy {
-        position:relative; z-index:1; color:#b9c6d9; max-width:770px; margin:18px 0 26px;
+        position:relative; z-index:1; color:#4b4844; max-width:770px; margin:18px 0 26px;
         font-size:1.04rem; line-height:1.65;
       }
       .trust-row {display:flex; flex-wrap:wrap; gap:10px; position:relative; z-index:1;}
       .trust-chip {
-        color:#dbe5f3; background:rgba(255,255,255,.055); border:1px solid rgba(255,255,255,.10);
-        padding:7px 11px; border-radius:9px; font-size:12px; font-weight:600;
+        color:#393734; background:rgba(250,247,242,.88); border:1px solid #cfc8be;
+        padding:7px 11px; border-radius:5px; font-size:12px; font-weight:650;
       }
 
       .proof-grid {display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:0 0 24px;}
-      .proof-card {background:#fff; border:1px solid var(--line); border-radius:14px; padding:15px 16px;}
-      .proof-value {font-size:1.22rem; font-weight:800; color:var(--ink); line-height:1.1;}
+      .proof-card {background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:15px 16px;}
+      .proof-value {font-family:Georgia,serif; font-size:1.34rem; font-weight:600; color:var(--ink); line-height:1.1;}
       .proof-label {color:var(--muted); font-size:.76rem; margin-top:5px;}
 
       .section-kicker {color:var(--indigo); font-size:.72rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase;}
@@ -100,46 +101,53 @@ st.markdown(
       .section-copy {color:var(--muted); font-size:.88rem; line-height:1.55; margin-bottom:13px;}
 
       [data-testid="stVerticalBlockBorderWrapper"] {
-        background:#fff; border:1px solid var(--line) !important; border-radius:18px !important;
-        box-shadow:0 7px 24px rgba(17,32,51,.045);
+        background:var(--surface); border:1px solid var(--line) !important; border-radius:8px !important;
+        box-shadow:none;
       }
       [data-testid="stFileUploaderDropzone"] {
-        min-height:128px; border:1.5px dashed #aeb9ca; background:#f8f9fc;
-        border-radius:14px; transition:.18s ease;
+        min-height:128px; border:1.5px dashed #9f978d; background:#f4f0ea;
+        border-radius:6px; transition:.18s ease;
       }
-      [data-testid="stFileUploaderDropzone"]:hover {border-color:var(--indigo); background:#f5f3ff;}
-      [data-testid="stFileUploaderDropzone"] button {border-radius:9px; border-color:#cfd7e4;}
-      [data-testid="stTextInput"] input {border-radius:10px; background:#fbfcfe;}
+      [data-testid="stFileUploaderDropzone"]:hover {border-color:var(--indigo); background:#f8dfda;}
+      [data-testid="stFileUploaderDropzone"] button {border-radius:5px; border:1px solid var(--ink); background:var(--surface); color:var(--ink); font-weight:700;}
+      [data-testid="stTextInput"] input {border-radius:5px; border-color:#9f978d; background:var(--surface);}
+      [data-testid="stTextInput"] input:focus {border-color:var(--indigo); box-shadow:0 0 0 1px var(--indigo);}
       .stButton > button[kind="primary"] {
-        min-height:48px; border:0; border-radius:11px; font-weight:750;
-        background:var(--indigo); box-shadow:0 7px 18px rgba(81,70,229,.22);
+        min-height:48px; border:1px solid var(--indigo); border-radius:6px; font-weight:750;
+        background:var(--indigo); color:#ffffff !important; box-shadow:none;
       }
       .stButton > button[kind="primary"]:hover {background:var(--indigo-dark);}
+      .stButton > button[kind="primary"]:focus {outline:3px solid rgba(234,51,35,.22); outline-offset:2px;}
+      .stButton > button[kind="primary"]:disabled,
+      .stButton > button[kind="primary"][disabled] {
+        background:#ded8cf !important; border-color:#c3bbb0 !important; color:#77716a !important;
+        box-shadow:none !important; cursor:not-allowed !important; opacity:1 !important;
+      }
 
       .category-wrap {display:flex; flex-wrap:wrap; gap:7px; margin:11px 0 17px;}
       .category-chip {
-        color:#334155; border:1px solid #d9e0ea; background:#f8fafc;
-        padding:6px 9px; border-radius:8px; font-size:.76rem; font-weight:650;
+        color:#393734; border:1px solid #cfc8be; background:#ebe5dd;
+        padding:6px 9px; border-radius:4px; font-size:.76rem; font-weight:650;
       }
       .feature-stack {display:grid; gap:9px; margin-top:10px;}
       .feature-row {
         display:grid; grid-template-columns:30px 1fr; gap:10px; align-items:start;
-        padding:11px 12px; border:1px solid #e2e7ef; background:#fff; border-radius:11px;
+        padding:11px 12px; border:1px solid var(--line); background:var(--surface); border-radius:5px;
       }
       .feature-number {
         width:28px; height:28px; display:flex; align-items:center; justify-content:center;
-        border-radius:8px; color:var(--indigo); background:#eeecff; font-size:.75rem; font-weight:800;
+        border-radius:4px; color:var(--indigo); background:#f8dfda; font-size:.75rem; font-weight:800;
       }
       .feature-title {color:var(--ink); font-size:.86rem; font-weight:750;}
       .feature-desc {color:var(--muted); font-size:.73rem; line-height:1.45; margin-top:2px;}
 
       .flow {display:grid; grid-template-columns:repeat(4,1fr); gap:9px; margin:22px 0;}
-      .flow-step {position:relative; background:#fff; border:1px solid var(--line); border-radius:13px; padding:14px;}
+      .flow-step {position:relative; background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:14px;}
       .flow-index {color:var(--indigo); font-size:.7rem; font-weight:850; letter-spacing:.08em;}
       .flow-name {color:var(--ink); font-weight:800; margin:4px 0 2px;}
       .flow-desc {color:var(--muted); font-size:.72rem; line-height:1.4;}
 
-      [data-testid="stMetric"] {background:#f8fafc; border:1px solid #e0e6ee; padding:14px 16px; border-radius:12px;}
+      [data-testid="stMetric"] {background:var(--surface); border:1px solid var(--line); padding:14px 16px; border-radius:6px;}
       [data-testid="stMetricValue"] {color:var(--ink);}
       .result-banner {background:#ecfdf5; border:1px solid #a7f3d0; color:#14532d; border-radius:13px; padding:14px 16px; margin:12px 0;}
       .small-note {color:var(--muted); font-size:.78rem; line-height:1.5;}
@@ -150,7 +158,7 @@ st.markdown(
 
       @media (max-width: 780px) {
         .block-container {padding-top:.8rem;}
-        .hero {padding:25px 21px 24px; border-radius:18px;}
+        .hero {padding:25px 21px 24px; border-radius:7px; box-shadow:6px 6px 0 var(--ink);}
         .hero h1 {font-size:2.25rem;}
         .proof-grid, .flow {grid-template-columns:repeat(2,1fr);}
         .status-pill {display:none;}
@@ -203,7 +211,7 @@ with left:
             unsafe_allow_html=True,
         )
         uploaded = st.file_uploader(
-            "Choose a .DOCX file",
+            "Upload a Word document (.DOCX)",
             type=["docx"],
             help="Maximum file size: 10 MB. Legacy .doc files and encrypted documents are not supported.",
         )
@@ -213,7 +221,7 @@ with left:
             help="Using the same key makes repeated PII map to the same synthetic replacement.",
         )
         process = st.button(
-            "Redact sensitive data",
+            "Redact sensitive data" if uploaded is not None else "Upload a DOCX to continue",
             type="primary",
             use_container_width=True,
             disabled=uploaded is None,
